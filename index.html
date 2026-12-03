@@ -34,7 +34,7 @@
   <link rel="preload" href="assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
   <noscript><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"></noscript>
-  <link rel="stylesheet" href="styles.css?v=20261203-1" />
+  <link rel="stylesheet" href="styles.css?v=20261203-2" />
 
   <script type="application/ld+json">
 {
@@ -144,7 +144,7 @@
             </picture>
           </div>
           <div class="store-buttons store-buttons-mobile" aria-label="Download the Adhan Paper app">
-            <a class="store-button" href="#" data-app-link aria-label="Download on the App Store"><i class="bi bi-apple"></i><span><small>Download on the</small>App Store</span></a>
+            <a class="store-button" href="https://apps.apple.com/us/app/adhan-paper/id6813155793" aria-label="Download on the App Store"><i class="bi bi-apple"></i><span><small>Download on the</small>App Store</span></a>
             <a class="store-button" href="#" data-play-link aria-label="Get it on Google Play"><i class="bi bi-google-play"></i><span><small>GET IT ON</small>Google Play</span></a>
           </div>
         </div>
@@ -167,7 +167,7 @@
             </article>
           </div>
           <div class="store-buttons store-buttons-desktop">
-            <a class="store-button" href="#" data-app-link aria-label="Download on the App Store"><i class="bi bi-apple"></i><span><small>Download on the</small>App Store</span></a>
+            <a class="store-button" href="https://apps.apple.com/us/app/adhan-paper/id6813155793" aria-label="Download on the App Store"><i class="bi bi-apple"></i><span><small>Download on the</small>App Store</span></a>
             <a class="store-button" href="#" data-play-link aria-label="Get it on Google Play"><i class="bi bi-google-play"></i><span><small>GET IT ON</small>Google Play</span></a>
           </div>
         </div>
@@ -244,45 +244,33 @@
           </div>
         </div>
       </div>
-    </section>
-
-    <section class="section-pad display-comparison" aria-labelledby="comparison-title" data-comparison>
-      <div class="container">
-        <h2 id="comparison-title">E-paper adhan clock or a tablet for prayer times?</h2>
-        <div class="comparison-stage">
-          <div class="comparison-grid">
-            <figure>
-              <div class="comparison-photo">
-                <img src="assets/compare-paper-day.webp" width="800" height="1000" alt="" loading="lazy">
-                <img src="assets/compare-paper-evening.webp" class="comparison-evening" width="800" height="1000" alt="" loading="lazy">
-                <img src="assets/compare-paper-night.webp" class="comparison-night" width="800" height="1000" alt="" loading="lazy">
-              </div>
-              <figcaption>Adhan Paper · e-paper</figcaption>
-            </figure>
-            <figure>
-              <div class="comparison-photo comparison-photo--tablet">
-                <img src="assets/compare-tablet-day.webp" width="800" height="1000" alt="" loading="lazy">
-                <img src="assets/compare-tablet-evening.webp" class="comparison-evening" width="800" height="1000" alt="" loading="lazy">
-                <img src="assets/compare-tablet-night.webp" class="comparison-night" width="800" height="1000" alt="" loading="lazy">
-              </div>
-              <figcaption>Tablet with prayer times</figcaption>
-            </figure>
-          </div>
-          <div class="comparison-controls" hidden>
-            <div class="comparison-slider">
-              <input id="comparison-light" type="range" min="0" max="100" step="1" value="0" aria-label="Room lighting" aria-valuetext="Daylight">
-              <span class="comparison-thumb" aria-hidden="true">☀</span>
+      <section class="section-pad display-comparison" id="light-demo" aria-labelledby="comparison-title" data-comparison>
+        <div class="container">
+          <div class="comparison-stage">
+            <h2 id="comparison-title">A day at home with Adhan Paper</h2>
+            <div class="comparison-photo">
+              <img src="assets/compare-paper-day.webp" width="800" height="1000" alt="Adhan Paper in a wooden frame displaying the five daily prayer times and mosque artwork" loading="lazy">
+              <img src="assets/compare-paper-evening.webp" class="comparison-evening" width="800" height="1000" alt="" loading="lazy">
+              <img src="assets/compare-paper-night.webp" class="comparison-night" width="800" height="1000" alt="" loading="lazy">
             </div>
-            <div class="comparison-stops">
-              <button type="button" data-light="day" data-symbol="☀" data-description="In daylight, the five daily prayer times on the e-paper display read like a printed page." aria-pressed="true">Daylight</button>
-              <button type="button" data-light="evening" data-symbol="◒" data-description="Adhan Paper remains readable by lamplight. The tablet emits its own light." aria-pressed="false">Evening</button>
-              <button type="button" data-light="night" data-symbol="☾" data-description="With the lamp off, Adhan Paper reflects only faint ambient light. The tablet lights the shelf and the space around it." aria-pressed="false">Night</button>
+            <div class="comparison-copy">
+              <div class="comparison-controls" hidden>
+                <div class="comparison-slider">
+                  <input id="comparison-light" type="range" min="0" max="100" step="1" value="0" aria-label="Room lighting" aria-valuetext="Daylight">
+                  <span class="comparison-thumb" aria-hidden="true">☀</span>
+                </div>
+                <div class="comparison-stops">
+                  <button type="button" data-light="day" data-symbol="☀" data-description="In daylight, the five daily prayer times on the e-paper display read like a printed page." aria-pressed="true">Daylight</button>
+                  <button type="button" data-light="evening" data-symbol="◒" data-description="By lamplight, the prayer times and artwork remain visible on the e-paper display." aria-pressed="false">Evening</button>
+                  <button type="button" data-light="night" data-symbol="☾" data-description="With the lamp off, the display is only visible when some ambient light remains." aria-pressed="false">Night</button>
+                </div>
+              </div>
+              <p data-comparison-description aria-live="polite">In daylight, the five daily prayer times on the e-paper display read like a printed page.</p>
+              <small>Illustration of the e-paper display.</small>
             </div>
           </div>
-          <p data-comparison-description aria-live="polite">In daylight, the five daily prayer times on the e-paper display read like a printed page.</p>
         </div>
-        <small>Illustrative comparison.</small>
-      </div>
+      </section>
     </section>
 
     <section class="questions-section section-pad" id="questions">
@@ -394,6 +382,6 @@
   </div>
 
   <div class="toast" role="status" aria-live="polite"></div>
-  <script src="script.js?v=20261203-1"></script>
+  <script src="script.js?v=20261203-2"></script>
 </body>
 </html>

@@ -1,5 +1,4 @@
 const CONFIG = {
-  appStoreUrl: "",
   playStoreUrl: "https://play.google.com/store/apps/details?id=com.aey.adhanpaper&pcampaignid=web_share",
   marketplaceUrl: "",
   // Set these after deploying the backend and creating the Cloudflare Turnstile widget.
@@ -51,7 +50,6 @@ function bindConfiguredLink(selector, url, missingMessage) {
   });
 }
 
-bindConfiguredLink('[data-app-link]', CONFIG.appStoreUrl, 'App Store link coming soon.');
 bindConfiguredLink('[data-play-link]', CONFIG.playStoreUrl, 'Google Play link coming soon.');
 bindConfiguredLink('[data-marketplace-link]', CONFIG.marketplaceUrl, 'Marketplace link coming soon.');
 

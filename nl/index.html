@@ -35,7 +35,7 @@
   <link rel="preload" href="../assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
   <noscript><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"></noscript>
-  <link rel="stylesheet" href="../styles.css?v=20261203-1" />
+  <link rel="stylesheet" href="../styles.css?v=20261203-2" />
 
   <script type="application/ld+json">
 {
@@ -147,7 +147,7 @@
             </picture>
           </div>
           <div class="store-buttons store-buttons-mobile" aria-label="Download de Adhan Paper-app">
-            <a class="store-button" href="#" data-app-link aria-label="Download in de App Store"><i class="bi bi-apple"></i><span><small>Download in de</small>App Store</span></a>
+            <a class="store-button" href="https://apps.apple.com/us/app/adhan-paper/id6813155793" aria-label="Download in de App Store"><i class="bi bi-apple"></i><span><small>Download in de</small>App Store</span></a>
             <a class="store-button" href="#" data-play-link aria-label="Download via Google Play"><i class="bi bi-google-play"></i><span><small>DOWNLOAD VIA</small>Google Play</span></a>
           </div>
         </div>
@@ -170,7 +170,7 @@
             </article>
           </div>
           <div class="store-buttons store-buttons-desktop">
-            <a class="store-button" href="#" data-app-link aria-label="Download in de App Store"><i class="bi bi-apple"></i><span><small>Download in de</small>App Store</span></a>
+            <a class="store-button" href="https://apps.apple.com/us/app/adhan-paper/id6813155793" aria-label="Download in de App Store"><i class="bi bi-apple"></i><span><small>Download in de</small>App Store</span></a>
             <a class="store-button" href="#" data-play-link aria-label="Download via Google Play"><i class="bi bi-google-play"></i><span><small>DOWNLOAD VIA</small>Google Play</span></a>
           </div>
         </div>
@@ -245,61 +245,49 @@
             <span><i class="bi bi-check2"></i> Vrijstaand ontwerp</span>
             <span><i class="bi bi-check2"></i> Draadloze app-synchronisatie</span>
           </div>
-          <a class="text-link product-comparison-link" href="#comparison-title">Vergelijk e-paper met een tablet voor gebedstijden <i class="bi bi-arrow-down" aria-hidden="true"></i></a>
+          <a class="text-link product-comparison-link" href="#light-demo">Bekijk het e-paperscherm bij daglicht en in het donker <i class="bi bi-arrow-down" aria-hidden="true"></i></a>
         </div>
       </div>
-    </section>
-
-    <section class="section-pad display-comparison" aria-labelledby="comparison-title" data-comparison>
-      <div class="container">
-        <h2 id="comparison-title">Adhan-klok met e-paper of tablet met gebedstijden?</h2>
-        <div class="comparison-stage">
-          <div class="comparison-grid">
-            <figure>
-              <div class="comparison-photo">
-                <img src="../assets/compare-paper-day.webp" width="800" height="1000" alt="" loading="lazy">
-                <img src="../assets/compare-paper-evening.webp" class="comparison-evening" width="800" height="1000" alt="" loading="lazy">
-                <img src="../assets/compare-paper-night.webp" class="comparison-night" width="800" height="1000" alt="" loading="lazy">
-              </div>
-              <figcaption>Adhan Paper · e-paper</figcaption>
-            </figure>
-            <figure>
-              <div class="comparison-photo comparison-photo--tablet">
-                <img src="../assets/compare-tablet-day.webp" width="800" height="1000" alt="" loading="lazy">
-                <img src="../assets/compare-tablet-evening.webp" class="comparison-evening" width="800" height="1000" alt="" loading="lazy">
-                <img src="../assets/compare-tablet-night.webp" class="comparison-night" width="800" height="1000" alt="" loading="lazy">
-              </div>
-              <figcaption>Tablet met gebedstijden</figcaption>
-            </figure>
-          </div>
-          <div class="comparison-controls" hidden>
-            <div class="comparison-slider">
-              <input id="comparison-light" type="range" min="0" max="100" step="1" value="0" aria-label="Licht in de kamer" aria-valuetext="Overdag">
-              <span class="comparison-thumb" aria-hidden="true">☀</span>
+      <section class="section-pad display-comparison" id="light-demo" aria-labelledby="comparison-title" data-comparison>
+        <div class="container">
+          <div class="comparison-stage">
+            <h2 id="comparison-title">Een dag met Adhan Paper in huis</h2>
+            <div class="comparison-photo">
+              <img src="../assets/compare-paper-day.webp" width="800" height="1000" alt="Adhan Paper in een houten lijst met de vijf dagelijkse gebedstijden en moskeekunst" loading="lazy">
+              <img src="../assets/compare-paper-evening.webp" class="comparison-evening" width="800" height="1000" alt="" loading="lazy">
+              <img src="../assets/compare-paper-night.webp" class="comparison-night" width="800" height="1000" alt="" loading="lazy">
             </div>
-            <div class="comparison-stops">
-              <button type="button" data-light="day" data-symbol="☀" data-description="Bij daglicht lees je de vijf dagelijkse gebedstijden op het e-paperscherm zoals op papier." aria-pressed="true">Overdag</button>
-              <button type="button" data-light="evening" data-symbol="◒" data-description="Bij lamplicht blijft Adhan Paper leesbaar. De tablet geeft zelf licht." aria-pressed="false">Avond</button>
-              <button type="button" data-light="night" data-symbol="☾" data-description="Met de lamp uit vangt Adhan Paper alleen het zwakke omgevingslicht. De tablet verlicht de plank en de directe omgeving." aria-pressed="false">Nacht</button>
+            <div class="comparison-copy">
+              <div class="comparison-controls" hidden>
+                <div class="comparison-slider">
+                  <input id="comparison-light" type="range" min="0" max="100" step="1" value="0" aria-label="Licht in de kamer" aria-valuetext="Overdag">
+                  <span class="comparison-thumb" aria-hidden="true">☀</span>
+                </div>
+                <div class="comparison-stops">
+                  <button type="button" data-light="day" data-symbol="☀" data-description="Bij daglicht lees je de vijf dagelijkse gebedstijden op het e-paperscherm zoals op papier." aria-pressed="true">Overdag</button>
+                  <button type="button" data-light="evening" data-symbol="◒" data-description="Bij lamplicht zijn de gebedstijden en de kunst nog zichtbaar op het e-paperscherm." aria-pressed="false">Avond</button>
+                  <button type="button" data-light="night" data-symbol="☾" data-description="Met de lamp uit is het scherm alleen zichtbaar als er nog wat omgevingslicht is." aria-pressed="false">Nacht</button>
+                </div>
+              </div>
+              <p data-comparison-description aria-live="polite">Bij daglicht lees je de vijf dagelijkse gebedstijden op het e-paperscherm zoals op papier.</p>
+              <small>Illustratie van het e-paperscherm.</small>
             </div>
           </div>
-          <p data-comparison-description aria-live="polite">Bij daglicht lees je de vijf dagelijkse gebedstijden op het e-paperscherm zoals op papier.</p>
         </div>
-        <small>Illustratieve vergelijking.</small>
-      </div>
+      </section>
     </section>
 
     <section class="section-pad" id="gebedstijden-thuis" aria-labelledby="thuis-title">
       <div class="container">
         <div class="section-heading centered">
           <span class="eyebrow">GEBEDSTIJDEN VOOR THUIS</span>
-          <h2 id="thuis-title">Van je app naar een rustige plek in huis.</h2>
-          <p>Adhan Paper is een fysiek, vrijstaand frame voor gebedstijden en islamitische kunst. Je stelt het in met de app; je hoeft geen tablet als gebedstijdenscherm neer te zetten.</p>
+          <h2 id="thuis-title">Een vaste plek voor je gebedstijden</h2>
+          <p>Op de plank, op een dressoir of naast je gebedsplek. Adhan Paper toont je gebedstijden en een kunstwerk naar keuze in één vrijstaande lijst.</p>
         </div>
         <div class="mini-features">
-          <article><div><strong>1. Stel je tijden in</strong><span>Kies in de app je locatie en berekeningsinstellingen of stem de tijden af op je lokale moskee.</span></div></article>
-          <article><div><strong>2. Kies je kunst</strong><span>Selecteer een islamitisch kunstwerk en synchroniseer je keuze draadloos met het frame.</span></div></article>
-          <article><div><strong>3. Zie de vijf gebeden</strong><span>Het frame toont Fajr, Dhuhr, Asr, Maghrib en Isha, met de islamitische en Gregoriaanse datum.</span></div></article>
+          <article><div><strong>1. Stel Adhan Paper in</strong><span>De app leidt je stap voor stap door de installatie.</span></div></article>
+          <article><div><strong>2. Kies een kunstwerk</strong><span>Kies islamitische kunst in de app en stuur die draadloos naar de lijst.</span></div></article>
+          <article><div><strong>3. Lees je gebedstijden af</strong><span>Fajr, Dhuhr, Asr, Maghrib en Isha staan bij elkaar, samen met de islamitische en gregoriaanse datum.</span></div></article>
         </div>
       </div>
     </section>
@@ -412,6 +400,6 @@
   </div>
 
   <div class="toast" role="status" aria-live="polite"></div>
-  <script src="../script.js?v=20261203-1"></script>
+  <script src="../script.js?v=20261203-2"></script>
 </body>
 </html>

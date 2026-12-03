@@ -466,45 +466,31 @@ body.modal-open { overflow: hidden; }
   .waitlist-input-row .button { width: 100%; }
 }
 .display-comparison {
-  background: #f3eee5;
-  text-align: center;
+  padding-top: clamp(16px, 4vw, 56px);
+  scroll-margin-top: 6rem;
 }
 
 .display-comparison h2 {
   scroll-margin-top: 6rem;
+  grid-area: title;
+  align-self: end;
+  margin-bottom: 0;
 }
 
 .comparison-stage {
-  max-width: 58rem;
-  margin: 0 auto .75rem;
-  overflow: hidden;
-  border-radius: 1.25rem;
-  background: var(--navy);
-  color: #fbf5e9;
-  box-shadow: 0 16px 38px #122b3a24;
-}
-
-.comparison-grid {
-  --comparison-blend: clamp(16px, 5vw, 56px);
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-}
-
-.comparison-grid figure {
-  margin: 0;
-  position: relative;
+  grid-template-areas: "title photo" "copy photo";
+  grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr);
+  grid-template-rows: 1fr 1fr;
+  gap: 1rem clamp(2rem, 6vw, 5rem);
 }
 
 .comparison-photo {
+  grid-area: photo;
+  align-self: center;
   position: relative;
-  width: calc(100% + var(--comparison-blend) / 2);
-  aspect-ratio: 1 / 1;
+  aspect-ratio: 6 / 5;
   overflow: hidden;
-}
-
-.comparison-photo--tablet {
-  margin-left: calc(var(--comparison-blend) / -2);
-  mask-image: linear-gradient(to right, transparent, #000 var(--comparison-blend));
 }
 
 .comparison-photo img {
@@ -524,15 +510,8 @@ body.modal-open { overflow: hidden; }
   opacity: var(--night-light, 0);
 }
 
-.comparison-grid figcaption {
-  padding: .65rem .25rem;
-  font-weight: 600;
-  color: #f6d8a6;
-}
-
 .comparison-controls {
-  width: min(25rem, calc(100% - 2rem));
-  margin: .25rem auto 0;
+  width: min(25rem, 100%);
 }
 
 .comparison-slider {
@@ -553,13 +532,13 @@ body.modal-open { overflow: hidden; }
 .comparison-slider input::-webkit-slider-runnable-track {
   height: 6px;
   border-radius: 10px;
-  background: linear-gradient(90deg, #f8cf82, #c98762, #a5b7df);
+  background: linear-gradient(90deg, #dfbb79, #b47a5a, #657893);
 }
 
 .comparison-slider input::-moz-range-track {
   height: 6px;
   border-radius: 10px;
-  background: linear-gradient(90deg, #f8cf82, #c98762, #a5b7df);
+  background: linear-gradient(90deg, #dfbb79, #b47a5a, #657893);
 }
 
 .comparison-slider input::-webkit-slider-thumb {
@@ -587,7 +566,8 @@ body.modal-open { overflow: hidden; }
   width: 36px;
   height: 36px;
   border-radius: 50%;
-  background: #fff3da;
+  background: var(--paper);
+  border: 1px solid #8a6d4c;
   color: var(--navy);
   font-size: 23px;
   line-height: 1;
@@ -610,29 +590,34 @@ body.modal-open { overflow: hidden; }
 }
 
 .comparison-stops button[aria-pressed="true"] {
-  color: #f6d8a6;
+  font-weight: 600;
   text-decoration: underline;
   text-underline-offset: .25em;
 }
 
 .comparison-controls :focus-visible {
-  outline: 2px solid #f6d8a6;
+  outline: 2px solid var(--navy);
   outline-offset: 2px;
 }
 
-.comparison-stage p {
-  margin: .25rem auto 0;
-  padding: 0 1rem 1.25rem;
-  max-width: 43rem;
-  min-height: 4.5rem;
+.comparison-copy {
+  grid-area: copy;
+  color: var(--muted);
 }
 
-@media (max-width: 540px) {
-  .display-comparison .container {
-    width: calc(100% - 24px);
-  }
+.comparison-copy p {
+  margin: .5rem 0;
+  line-height: 1.65;
+}
 
-  .comparison-photo {
-    aspect-ratio: 4 / 5;
+.comparison-copy small {
+  font-size: .75rem;
+}
+
+@media (max-width: 760px) {
+  .comparison-stage {
+    grid-template-areas: "title" "photo" "copy";
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: auto;
   }
 }

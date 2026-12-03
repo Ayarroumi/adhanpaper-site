@@ -17,7 +17,6 @@ Open `script.js` and fill in the values inside `CONFIG`:
 
 ```js
 const CONFIG = {
-  appStoreUrl: "https://...",
   playStoreUrl: "https://...",
   marketplaceUrl: "https://...",
   waitlistEndpoint: "https://YOUR_API_ID.execute-api.eu-west-1.amazonaws.com/waitlist",
@@ -25,7 +24,7 @@ const CONFIG = {
 };
 ```
 
-Until the app/marketplace URLs are filled in, those buttons show a small coming-soon message. All **Shop now** buttons open the launch waitlist popup.
+The App Store buttons link directly from the English and Dutch HTML pages. If the Google Play or marketplace URL is missing, its button shows a coming-soon message. All **Shop now** buttons open the launch waitlist popup.
 
 ## Contact email
 
