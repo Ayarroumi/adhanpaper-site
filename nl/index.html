@@ -35,7 +35,7 @@
   <link rel="preload" href="../assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
   <noscript><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"></noscript>
-  <link rel="stylesheet" href="../styles.css?v=20260907-1" />
+  <link rel="stylesheet" href="../styles.css?v=20261203-1" />
 
   <script type="application/ld+json">
 {
@@ -98,8 +98,9 @@
       <div class="container hero-grid">
         <div class="hero-copy reveal">
           <span class="eyebrow">ADHAN PAPER</span>
-          <h1>Gebedstijden.<br><em>Om bij stil<br>te staan.</em></h1>
-          <p class="lead">Adhan Paper is een moderne adhan klok voor gebedstijden thuis. Het papierachtige kleurenscherm brengt de vijf dagelijkse gebeden, islamitische kunst en betekenis in huis, zonder schermgloed.</p>
+          <h1>Een moderne adhan-klok <em>voor thuis</em></h1>
+          <p class="hero-tagline">Gebedstijden. Om bij stil te staan.</p>
+          <p class="lead">Adhan Paper toont de vijf dagelijkse gebedstijden en islamitische kunst op een papierachtig kleurenscherm zonder schermgloed.</p>
           <div class="hero-actions">
             <a class="button button-primary" href="#kopen" data-shop-link>Op de wachtlijst <i class="bi bi-arrow-right"></i></a>
             <a class="text-link" href="#kunst">Bekijk de kunst <i class="bi bi-arrow-down"></i></a>
@@ -237,14 +238,54 @@
         <div class="product-image reveal"><img src="../assets/art-kaaba-with-times.webp" width="1086" height="1448" alt="Adhan Paper adhan klok met The Sacred House, datum en dagelijkse gebedstijden" loading="lazy" decoding="async" /></div>
         <div class="product-copy reveal delay-1">
           <span class="eyebrow">MET ZORG GEMAAKT</span>
-          <h2>Een moderne adhan klok.<br>Ontworpen voor thuis.</h2>
+          <h2>Een e-paperscherm in een vrijstaande lijst</h2>
           <p>De warme lijst, witte binnenrand en het matte, papierachtige oppervlak laten Adhan Paper meer aanvoelen als ingelijste kunst dan als een gewoon digitaal scherm.</p>
           <div class="product-points">
             <span><i class="bi bi-check2"></i> Papierachtig kleurenscherm</span>
             <span><i class="bi bi-check2"></i> Vrijstaand ontwerp</span>
             <span><i class="bi bi-check2"></i> Draadloze app-synchronisatie</span>
           </div>
+          <a class="text-link product-comparison-link" href="#comparison-title">Vergelijk e-paper met een tablet voor gebedstijden <i class="bi bi-arrow-down" aria-hidden="true"></i></a>
         </div>
+      </div>
+    </section>
+
+    <section class="section-pad display-comparison" aria-labelledby="comparison-title" data-comparison>
+      <div class="container">
+        <h2 id="comparison-title">Adhan-klok met e-paper of tablet met gebedstijden?</h2>
+        <div class="comparison-stage">
+          <div class="comparison-grid">
+            <figure>
+              <div class="comparison-photo">
+                <img src="../assets/compare-paper-day.webp" width="800" height="1000" alt="" loading="lazy">
+                <img src="../assets/compare-paper-evening.webp" class="comparison-evening" width="800" height="1000" alt="" loading="lazy">
+                <img src="../assets/compare-paper-night.webp" class="comparison-night" width="800" height="1000" alt="" loading="lazy">
+              </div>
+              <figcaption>Adhan Paper · e-paper</figcaption>
+            </figure>
+            <figure>
+              <div class="comparison-photo comparison-photo--tablet">
+                <img src="../assets/compare-tablet-day.webp" width="800" height="1000" alt="" loading="lazy">
+                <img src="../assets/compare-tablet-evening.webp" class="comparison-evening" width="800" height="1000" alt="" loading="lazy">
+                <img src="../assets/compare-tablet-night.webp" class="comparison-night" width="800" height="1000" alt="" loading="lazy">
+              </div>
+              <figcaption>Tablet met gebedstijden</figcaption>
+            </figure>
+          </div>
+          <div class="comparison-controls" hidden>
+            <div class="comparison-slider">
+              <input id="comparison-light" type="range" min="0" max="100" step="1" value="0" aria-label="Licht in de kamer" aria-valuetext="Overdag">
+              <span class="comparison-thumb" aria-hidden="true">☀</span>
+            </div>
+            <div class="comparison-stops">
+              <button type="button" data-light="day" data-symbol="☀" data-description="Bij daglicht lees je de vijf dagelijkse gebedstijden op het e-paperscherm zoals op papier." aria-pressed="true">Overdag</button>
+              <button type="button" data-light="evening" data-symbol="◒" data-description="Bij lamplicht blijft Adhan Paper leesbaar. De tablet geeft zelf licht." aria-pressed="false">Avond</button>
+              <button type="button" data-light="night" data-symbol="☾" data-description="Met de lamp uit vangt Adhan Paper alleen het zwakke omgevingslicht. De tablet verlicht de plank en de directe omgeving." aria-pressed="false">Nacht</button>
+            </div>
+          </div>
+          <p data-comparison-description aria-live="polite">Bij daglicht lees je de vijf dagelijkse gebedstijden op het e-paperscherm zoals op papier.</p>
+        </div>
+        <small>Illustratieve vergelijking.</small>
       </div>
     </section>
 
@@ -273,8 +314,8 @@
         </div>
         <div class="question-list">
           <article class="question-item reveal">
-            <h3>Wat is een adhan klok?</h3>
-            <p>Een adhan klok, ook wel azan klok of gebedstijden klok genoemd, toont de vijf dagelijkse islamitische gebedstijden. Adhan Paper combineert deze met islamitische kunst op een papierachtig scherm voor thuis.</p>
+            <h3>Wat is een adhan-klok?</h3>
+            <p>Een adhan-klok, ook wel azan-klok of gebedsklok genoemd, toont de vijf dagelijkse islamitische gebedstijden en kan de adhan afspelen. Adhan Paper toont daarnaast islamitische kunst in een vrijstaande lijst.</p>
           </article>
           <article class="question-item reveal delay-1">
             <h3>Hoe worden de gebedstijden ingesteld?</h3>
@@ -285,8 +326,8 @@
             <p>Adhan Paper toont Fajr, Dhuhr, Asr, Maghrib en Isha, samen met de islamitische en Gregoriaanse datum en het gekozen islamitische kunstwerk.</p>
           </article>
           <article class="question-item reveal delay-1">
-            <h3>Waarom een papierachtig scherm?</h3>
-            <p>Het scherm heeft een matte, papierachtige uitstraling zonder schermgloed. Daardoor past de adhan klok in de kamer als een ingelijst kunstwerk.</p>
+            <h3>Hoe lees je een e-paperscherm in het donker?</h3>
+            <p>Het e-paperscherm van Adhan Paper weerkaatst omgevingslicht, zoals papier. Bij daglicht of lamplicht kun je de gebedstijden aflezen. In een volledig donkere kamer heb je een lamp nodig.</p>
           </article>
         </div>
       </div>
@@ -371,6 +412,6 @@
   </div>
 
   <div class="toast" role="status" aria-live="polite"></div>
-  <script src="../script.js"></script>
+  <script src="../script.js?v=20261203-1"></script>
 </body>
 </html>

@@ -250,3 +250,68 @@ waitlistForm?.addEventListener('submit', async event => {
     submitButton.innerHTML = `${waitlistText.join} <i class="bi bi-arrow-right"></i>`;
   }
 });
+document.querySelectorAll('[data-comparison]').forEach(async (section) => {
+  const controls = section.querySelector('.comparison-controls');
+  const range = controls.querySelector('input');
+  const thumb = controls.querySelector('.comparison-thumb');
+  const stops = Array.from(controls.querySelectorAll('[data-light]'));
+  const description = section.querySelector('[data-comparison-description]');
+  const stage = section.querySelector('.comparison-stage');
+  const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+  let activeStop;
+  let animationFrame;
+
+  function setLighting(value) {
+    const position = value / 100;
+    stage.style.setProperty('--light-position', position);
+    stage.style.setProperty('--evening-light', Math.min(1, position * 2));
+    stage.style.setProperty('--night-light', Math.max(0, position * 2 - 1));
+
+    const stop = stops[Math.round(position * 2)];
+    if (stop === activeStop) return;
+
+    activeStop = stop;
+    range.setAttribute('aria-valuetext', stop.textContent);
+    thumb.textContent = stop.dataset.symbol;
+    stops.forEach((button) => button.setAttribute('aria-pressed', button === stop));
+    description.textContent = stop.dataset.description;
+  }
+
+  function slideTo(target) {
+    cancelAnimationFrame(animationFrame);
+    const start = range.valueAsNumber;
+    if (start === target) return;
+    if (reduceMotion.matches) {
+      range.value = target;
+      setLighting(target);
+      return;
+    }
+
+    const started = performance.now();
+    function advance(now) {
+      const progress = Math.min(1, (now - started) / 360);
+      const eased = progress * progress * (3 - 2 * progress);
+      range.value = Math.round(start + (target - start) * eased);
+      setLighting(range.valueAsNumber);
+      if (progress < 1) animationFrame = requestAnimationFrame(advance);
+    }
+    animationFrame = requestAnimationFrame(advance);
+  }
+
+  // Decode the lighting layers before enabling the control to avoid flashes while dragging.
+  try {
+    const images = Array.from(stage.querySelectorAll('.comparison-photo img'));
+    await Promise.all(images.map((image) => image.decode()));
+  } catch {
+    return;
+  }
+
+  range.addEventListener('pointerdown', () => cancelAnimationFrame(animationFrame));
+  range.addEventListener('input', () => {
+    cancelAnimationFrame(animationFrame);
+    setLighting(range.valueAsNumber);
+  });
+  stops.forEach((stop, index) => stop.addEventListener('click', () => slideTo(index * 50)));
+  setLighting(range.valueAsNumber);
+  controls.hidden = false;
+});
